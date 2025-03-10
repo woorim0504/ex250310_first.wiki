@@ -12,10 +12,10 @@ Welcome to the ex250310_first wiki!
 * 태그1
 * 태그2
 
-***c
+'''c
 #include <studio.h>
 int main()
 {
    return 0;
 }
-***
+'''
